@@ -1,0 +1,1004 @@
+# Editor screens for Pages CMS (https://pagescms.org). Written in JSON, which is valid YAML.
+{
+  "media": [
+    {
+      "name": "images",
+      "label": "Images",
+      "input": "public/uploads",
+      "output": "/uploads",
+      "categories": [
+        "image"
+      ],
+      "rename": "safe"
+    },
+    {
+      "name": "film",
+      "label": "Film",
+      "input": "public/media",
+      "output": "/media",
+      "categories": [
+        "video",
+        "image"
+      ],
+      "rename": "safe"
+    }
+  ],
+  "settings": {
+    "content": {
+      "merge": true
+    }
+  },
+  "content": [
+    {
+      "name": "about",
+      "label": "About us page",
+      "type": "file",
+      "path": "content/about.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "headTitle",
+          "label": "Page heading",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "headText",
+          "label": "Line under the heading",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "heading",
+          "label": "Introduction heading",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "intro",
+          "label": "Introduction (leave an empty line between paragraphs)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "facts",
+          "label": "Key figures",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{value} {label}"
+            }
+          },
+          "fields": [
+            {
+              "name": "value",
+              "label": "Figure",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "label",
+              "label": "What it is",
+              "type": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "direction",
+          "label": "Vision, mission, approach",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "services",
+          "label": "What we do",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Why Healthvalors",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "serveHeading",
+          "label": "Who we serve: heading",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "serve",
+          "label": "Who we serve",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "steps",
+          "label": "Going live: steps in order",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "timeline",
+          "label": "Company journey",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{year} {title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "year",
+              "label": "Year",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "desc",
+              "label": "Description",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "privacy",
+      "label": "Privacy policy",
+      "type": "file",
+      "path": "content/privacy.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Page heading",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "updated",
+          "label": "Last updated",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "sections",
+          "label": "Sections",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{heading}"
+            }
+          },
+          "fields": [
+            {
+              "name": "heading",
+              "label": "Heading",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "solutions",
+      "label": "Solutions and modules",
+      "type": "file",
+      "path": "content/solutions.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "solutions",
+          "label": "Solutions",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{name}"
+            }
+          },
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "id",
+              "label": "Id (used in the page address; do not change)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "cat",
+              "label": "Category",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "color",
+              "label": "Colour (like #2B547E)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "tag",
+              "label": "Tagline",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "intro",
+              "label": "Introduction",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "purpose",
+              "label": "Purpose",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "benefits",
+              "label": "Benefits (points)",
+              "type": "object",
+              "list": {
+                "collapsible": {
+                  "collapsed": true,
+                  "summary": "{title}"
+                }
+              },
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "type": "string",
+                  "required": true
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "type": "text",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "name": "uses",
+              "label": "Everyday uses (points)",
+              "type": "string",
+              "list": true
+            },
+            {
+              "name": "modules",
+              "label": "Modules",
+              "type": "object",
+              "list": {
+                "collapsible": {
+                  "collapsed": true,
+                  "summary": "{name}"
+                }
+              },
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Module name",
+                  "type": "string",
+                  "required": true
+                },
+                {
+                  "name": "summary",
+                  "label": "What it does",
+                  "type": "text",
+                  "required": true
+                },
+                {
+                  "name": "group",
+                  "label": "Group heading on the solution page",
+                  "type": "string"
+                },
+                {
+                  "name": "category",
+                  "label": "Category",
+                  "type": "string"
+                },
+                {
+                  "name": "code",
+                  "label": "Code (leave empty for a new module)",
+                  "type": "string"
+                }
+              ]
+            },
+            {
+              "name": "links",
+              "label": "Related solutions (ids, e.g. lab)",
+              "type": "string",
+              "list": true
+            },
+            {
+              "name": "demo",
+              "label": "On-screen preview",
+              "type": "select",
+              "options": {
+                "values": [
+                  "none",
+                  "hmis",
+                  "flow",
+                  "lims",
+                  "supply",
+                  "billing",
+                  "hrms",
+                  "connect",
+                  "access"
+                ]
+              }
+            },
+            {
+              "name": "image",
+              "label": "Photo (optional)",
+              "type": "image",
+              "options": {
+                "media": "images"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blogs",
+      "label": "Blogs",
+      "type": "file",
+      "path": "content/blogs.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "blogs",
+          "label": "Articles (the first one is featured)",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{title}"
+            }
+          },
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title (also makes the page address)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "status",
+              "label": "Status",
+              "type": "select",
+              "options": {
+                "values": [
+                  {
+                    "value": "hidden",
+                    "label": "Hidden: not on the site"
+                  },
+                  {
+                    "value": "draft",
+                    "label": "Draft: on the site with a draft label, not in Google"
+                  },
+                  {
+                    "value": "published",
+                    "label": "Published"
+                  }
+                ]
+              },
+              "default": "hidden",
+              "required": true
+            },
+            {
+              "name": "cat",
+              "label": "Category",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "desc",
+              "label": "Short summary",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "min",
+              "label": "Minutes to read",
+              "type": "number",
+              "required": true
+            },
+            {
+              "name": "image",
+              "label": "Cover image",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "required": true
+            },
+            {
+              "name": "author",
+              "label": "Author",
+              "type": "string"
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "date",
+              "options": {
+                "format": "d MMMM yyyy"
+              }
+            },
+            {
+              "name": "body",
+              "label": "Article text (leave an empty line between paragraphs)",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clients",
+      "label": "Clients",
+      "type": "file",
+      "path": "content/clients.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "clients",
+          "label": "Hospitals",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{name}"
+            }
+          },
+          "fields": [
+            {
+              "name": "name",
+              "label": "Hospital name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "logo",
+              "label": "Logo",
+              "type": "image",
+              "options": {
+                "media": "images"
+              },
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reviews",
+      "label": "Reviews",
+      "type": "file",
+      "path": "content/reviews.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "reviews",
+          "label": "Reviews (the first two show on the home page)",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{hospital}"
+            }
+          },
+          "fields": [
+            {
+              "name": "hospital",
+              "label": "Hospital",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "name",
+              "label": "Person",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "role",
+              "label": "Role",
+              "type": "string"
+            },
+            {
+              "name": "place",
+              "label": "City and size",
+              "type": "string"
+            },
+            {
+              "name": "result",
+              "label": "Headline result",
+              "type": "string"
+            },
+            {
+              "name": "text",
+              "label": "Quote",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "faqs",
+      "label": "FAQs",
+      "type": "file",
+      "path": "content/faqs.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "faqs",
+          "label": "Questions",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{q}"
+            }
+          },
+          "fields": [
+            {
+              "name": "c",
+              "label": "Category",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "q",
+              "label": "Question",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "a",
+              "label": "Answer",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "integrations",
+      "label": "Integrations",
+      "type": "file",
+      "path": "content/integrations.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "integrations",
+          "label": "Integrations",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{name}"
+            }
+          },
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "text",
+              "label": "One sentence",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "icon",
+              "label": "Icon",
+              "type": "select",
+              "options": {
+                "values": [
+                  "chat",
+                  "finance",
+                  "scan",
+                  "lab",
+                  "barcode",
+                  "finger",
+                  "care",
+                  "flow",
+                  "supply",
+                  "people",
+                  "connect",
+                  "access",
+                  "db",
+                  "shield",
+                  "layers",
+                  "send",
+                  "search",
+                  "pin"
+                ]
+              },
+              "required": true
+            },
+            {
+              "name": "solution",
+              "label": "Links to",
+              "type": "select",
+              "options": {
+                "values": [
+                  {
+                    "value": "care",
+                    "label": "ValoraCare"
+                  },
+                  {
+                    "value": "flow",
+                    "label": "ValoraFlow"
+                  },
+                  {
+                    "value": "lab",
+                    "label": "ValoraLab"
+                  },
+                  {
+                    "value": "supply",
+                    "label": "ValoraSupply"
+                  },
+                  {
+                    "value": "finance",
+                    "label": "ValoraFinance"
+                  },
+                  {
+                    "value": "people",
+                    "label": "ValoraPeople"
+                  },
+                  {
+                    "value": "connect",
+                    "label": "ValoraConnect"
+                  },
+                  {
+                    "value": "access",
+                    "label": "ValoraAccess"
+                  }
+                ]
+              },
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "certifications",
+      "label": "Certifications",
+      "type": "file",
+      "path": "content/certifications.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "certifications",
+          "label": "Certifications",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{name}"
+            }
+          },
+          "fields": [
+            {
+              "name": "name",
+              "label": "Short name (e.g. NABH)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "short",
+              "label": "Line under the logo (home page)",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Full title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "logo",
+              "label": "Logo (optional)",
+              "type": "image",
+              "options": {
+                "media": "images"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "contact",
+      "label": "Contact details",
+      "type": "file",
+      "path": "content/contact.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "hours",
+          "label": "Opening hours",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "mapQuery",
+          "label": "Address searched on Google Maps",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "mapLabel",
+          "label": "Address shown under the map",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "offices",
+          "label": "Offices (the first is the head office)",
+          "type": "object",
+          "list": {
+            "collapsible": {
+              "collapsed": true,
+              "summary": "{city}"
+            }
+          },
+          "fields": [
+            {
+              "name": "city",
+              "label": "City",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "role",
+              "label": "What the office does",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "street",
+              "label": "Street address",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "postalCode",
+              "label": "PIN code",
+              "type": "string"
+            },
+            {
+              "name": "region",
+              "label": "State",
+              "type": "string",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "media",
+      "label": "Images and film",
+      "type": "file",
+      "path": "content/media.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "homeImage",
+          "label": "Home page photo",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "aboutImage",
+          "label": "About page photo",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "contactImage",
+          "label": "Contact page photo",
+          "type": "image",
+          "options": {
+            "media": "images"
+          },
+          "required": true
+        },
+        {
+          "name": "film",
+          "label": "Corporate film (MP4)",
+          "type": "file",
+          "options": {
+            "media": "film"
+          },
+          "required": true
+        },
+        {
+          "name": "filmPoster",
+          "label": "Film cover picture",
+          "type": "image",
+          "options": {
+            "media": "film"
+          },
+          "required": true
+        },
+        {
+          "name": "filmSeconds",
+          "label": "Film length in seconds",
+          "type": "number",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "chatbot",
+      "label": "Chatbot greeting and questions",
+      "type": "file",
+      "path": "content/chatbot.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "greeting",
+          "label": "Greeting",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "suggestions",
+          "label": "Suggested questions",
+          "type": "string",
+          "list": true
+        }
+      ]
+    },
+    {
+      "name": "knowledge",
+      "label": "Chatbot knowledge",
+      "type": "file",
+      "path": "agent/data/knowledge.md",
+      "description": "Everything the assistant is allowed to say comes from this text.",
+      "format": "raw"
+    }
+  ]
+}

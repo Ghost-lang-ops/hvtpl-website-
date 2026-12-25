@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B1B2E" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Old hash links (#hms, #impact, ...) go to the new clean URLs.
+      (function () {
+        var m = { home: '/', about: '/about', hms: '/solutions', specialties: '/solutions/valoracare', impact: '/impact-faqs', contact: '/contact' };
+        var k = location.hash.replace(/^#\/?/, '').toLowerCase();
+        if (k && m[k]) location.replace(m[k]);
+      })();
+    </script>
+    <!--seo-head-->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
